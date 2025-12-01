@@ -1,4 +1,5 @@
-<!DOCTYPE html>
+cd /workspaces/mi-tienda-usados
+python3 -m http.server 8000<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
@@ -129,28 +130,79 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 1. BASE DE DATOS DE PRODUCTOS (JSON) ---
     const productos = [
       {
-        titulo: "Campera Adidas Blanca",
-        descripcion: "Talla M, estado 9/10 (casi nueva), muy abrigada. Perfecta para invierno.",
-        precio: "45.000 ARS",
-        imagenes: ["adidas-blanca-1.jpeg", "adidas-blanca-2.jpeg"],
-        whatsapp_texto: "Hola! Estoy interesado en la Campera Adidas Blanca"
+        titulo: "Campera Adidas Seleccion Argentina",
+        descripcion: "Campera rompeviento ORIGINAL, Selección Argentina. Talle M. Blanca. Como nueva.",
+        precio: "200.000 ARS",
+        imagenes: ["adidas-blanca.jpeg", "adidas-blanca-2.jpeg"],
+        whatsapp_texto: "Hola! Estoy interesado en la Campera Adidas Seleccion Argentina"
       },
       {
         titulo: "Campera Adidas Milan",
-        descripcion: "Edición especial, talla L. Estado 8/10. Ideal para fanáticos del AC Milan.",
-        precio: "55.000 ARS",
-        imagenes: ["adidas-milan.jpeg"], // Solo una imagen
+        descripcion: "Edición especial, ORIGINAL. Talle M, negra. Buen estado.",
+        precio: "100.000 ARS",
+        imagenes: ["adidas-milan.jpeg"],
         whatsapp_texto: "Hola! Estoy interesado en la Campera Adidas Milan"
       },
       {
         titulo: "Campera Adidas Negra",
-        descripcion: "Talla S. Clásica con rayas blancas. Estado impecable 9.5/10. Usada solo una vez.",
-        precio: "38.000 ARS",
-        imagenes: ["adidas-negra-1.jpeg", "adidas-negra-2.jpeg"],
+        descripcion: "ORIGINAL, estado impecable, como nueva. Talle L. Rompevientos negra con rayas blancas.",
+        precio: "160.000 ARS",
+        imagenes: ["adidas-negra.jpeg", "adidas-negra-2.jpeg"],
         whatsapp_texto: "Hola! Estoy interesado en la Campera Adidas Negra"
+      },
+      {
+        titulo: "Campera Puma ORIGINAL",
+        descripcion: "Campera de polyester gris claro. Talle M, como nueva.",
+        precio: "130.000 ARS",
+        imagenes: ["Puma.jpeg", "puma-2.jpeg"],
+        whatsapp_texto: "Hola! Estoy interesado en Campera Puma ORIGINAL"
+      },
+      {
+        titulo: "Alacena 2 puertas",
+        descripcion: "Alacena colgante de 2 puertas. Buen estado.",
+        precio: "120.000 ARS",
+        imagenes: ["alacena.jpeg", "alacena-2.jpeg"],
+        whatsapp_texto: "Hola! Estoy interesado en la Alacena 2 puertas"
+      },
+      {
+        titulo: "Biblioteca/Estanteria",
+        descripcion: "Biblioteca de melamina. Estado muy bueno.",
+        precio: "90.000 ARS",
+        imagenes: ["Biblioteca.jpeg", "Biblioteca-2.jpeg"],
+        whatsapp_texto: "Hola! Estoy interesado en la Biblioteca"
+      },
+      {
+        titulo: "Espejo c/ marco",
+        descripcion: "Espejo con marco de madera negro. Buen estado.",
+        precio: "50.000 ARS",
+        imagenes: ["Espejo.jpeg"],
+        whatsapp_texto: "Hola! Estoy interesado en el Espejo"
+      },
+      {
+        titulo: "Home Theater Completo",
+        descripcion: "Sistema Home Theater con 5 parlantes. Estado muy bueno.",
+        precio: "230.000 ARS",
+        imagenes: ["Home-Teather.jpeg", "Home-teather-2.jpeg"],
+        whatsapp_texto: "Hola! Estoy interesado en el Home Theater"
+      },
+      {
+        titulo: "Isla de madera rectangular",
+        descripcion: "Isla rectangular con patas de hierro. Incluye espacio de almacenamiento.",
+        precio: "650.000 ARS",
+        imagenes: ["Isla-2.jpeg", "Isla-3.jpeg", "Isla-4.jpeg"],
+        whatsapp_texto: "Hola! Estoy interesado en la Isla de madera rectangular"
+      },
+      {
+        titulo: "Mesa blanca de madera",
+        descripcion: "Mesa cuadrada de madera con espacio para enchufes. Ideal para oficinas. Buen estado.",
+        precio: "370.000 ARS",
+        imagenes: ["Mesa-cuadrada.jpeg", "Mesa-3.jpeg", "Mesa-rectangular-2.jpeg"],
+        whatsapp_texto: "Hola! Estoy interesado en la Mesa blanca de madera"
       }
-      // ¡Añade más productos aquí!
+
+    // Agrega más productos aquí...
     ];
+  
 
     const phoneNumber = "5493549581831"; // Tu número de WhatsApp
 
